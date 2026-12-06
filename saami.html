@@ -219,6 +219,30 @@
       transition: color 0.2s, border-color 0.2s;
     }
     .privacy-btn:hover { color: #00f5a0; border-color: #00f5a0; }
+
+    /* Уведомление о публичной оферте */
+    .offer-notice {
+      margin-top: 18px;
+      padding: 16px 20px;
+      background: rgba(0, 245, 160, 0.06);
+      border: 1px solid #00f5a0;
+      border-radius: 12px;
+      text-align: left;
+      font-size: 13px;
+      line-height: 1.6;
+      color: #dce6f0;
+    }
+    .offer-notice strong.title {
+      display: block;
+      color: #00f5a0;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .offer-notice b {
+      color: #ffffff;
+    }
   </style>
 </head>
 <body>
@@ -311,6 +335,16 @@
         Аттестация гида-экскурсовода: Т027-01363-51/02759743<br>
         Оператор персональных данных: №7585910<br>
         Мы используем Яндекс.Метрику и файлы cookie для сбора данных (We use Yandex.Metrika and cookies to analyze site traffic).
+      </div>
+      <div class="offer-notice">
+        <strong class="title">Legal Notice — Not a Public Offer</strong>
+        This website and all information published on it — including tour descriptions, prices,
+        itineraries, and availability — are provided for informational purposes only and
+        <b>do not constitute a public offer</b> as defined by
+        <b>Article 437(2) of the Civil Code of the Russian Federation</b>.
+        No contract shall be deemed concluded with any visitor to this website.
+        A binding agreement is formed only upon individual written confirmation between you
+        and Ivan Aurora Tour.
       </div>
       <a class="privacy-btn" href="privacy.html">Privacy Policy</a>
     </footer>
